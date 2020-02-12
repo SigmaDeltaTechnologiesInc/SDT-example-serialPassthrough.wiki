@@ -1,5 +1,3 @@
-# SDT-example-serialPassthrough
-
 ## 1. Getting started
 
 SerialPassThrough example for Mbed OS
